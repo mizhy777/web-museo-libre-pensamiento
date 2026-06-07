@@ -1,0 +1,6 @@
+{
+  "name": "Museo Libre Pensamiento - Villa del Rosario",
+  "description": "Plataforma académica interactiva del Museo Libre Pensamiento de Villa del Rosario. Presenta galerías arqueológicas virtuales, simulaciones paleográficas de manuscritos históricos de 1821 mediante Inteligencia Artificial, y una mesa de debate crítico ilustrado de la Gran Colombia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
